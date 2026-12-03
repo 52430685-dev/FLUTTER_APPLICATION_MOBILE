@@ -80,7 +80,7 @@ class _HomeScreenState extends State<HomeScreen> {
               child: tasks.isEmpty
                   ? const Center(
                       child: Text(
-                        'No tasks yet. Add your first task',
+                        'No tasks yet. Add your first task!',
                         style: TextStyle(fontSize: 16),
                       ),
                     )
